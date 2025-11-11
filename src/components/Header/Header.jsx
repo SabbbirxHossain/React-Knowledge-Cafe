@@ -1,9 +1,12 @@
 import React from 'react'
 
+import profile from '../../assets/images/profile.png'
+
 const Header = () => {
   return (
-    <div>
-      <h1 className='bg-green-400 text-center text-3xl p-4 font-bold '>Welcome To My Web Page.</h1>
+    <div className='flex justify-between items-center mx-3 p-4 border-b-2'>
+      <h1 className='text-4xl font-bold'>Knowledge Cafe</h1>
+      <img src={profile} alt="" />
     </div>
   )
 }
